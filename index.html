@@ -242,6 +242,7 @@
   .j-eyebrow{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(20px,3vh,30px);display:flex;align-items:center;gap:12px}
   .j-eyebrow::before{content:"";width:28px;height:1px;background:var(--deepgold)}
   .journal-card{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(22px,3.5vw,48px);align-items:center;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--panel);transition:box-shadow .4s var(--ease),transform .4s var(--ease)}
+  .journal-card + .journal-card{margin-top:clamp(22px,3.5vw,40px)}
   .journal-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(68,59,49,.5)}
   .jc-media{position:relative;aspect-ratio:16/11;overflow:hidden}
   .jc-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}
@@ -291,7 +292,7 @@
     <p class="hero-tag">SUNSCREEN BUILT FOR OUTDOOR SPORTS</p>
     <h1><span>Keep on</span><span>the sunny side.</span></h1>
     <p class="hero-sub">Blazing sun, hours of sweat, whatever your sport. ANYARVO keeps up — so you can stay out longer.</p>
-    <p class="hero-now"><a href="/journal/born-by-the-sea">Now — Born by the Sea <span aria-hidden="true">&rarr;</span></a></p>
+    <p class="hero-now"><a href="/journal/the-ocean-office">Now — The Ocean Office <span aria-hidden="true">&rarr;</span></a></p>
   </div>
   <span class="cue" aria-hidden="true"></span>
 </section>
@@ -398,6 +399,14 @@
 <!-- JOURNAL -->
 <section class="section" id="journal">
   <div class="wrap">
+    <a class="journal-card r" href="/journal/the-ocean-office">
+      <div class="jc-media"><img src="images/journal/rosie/01.jpg" alt="ANYARVO Journal — Rosie Jaffurs on the North Shore" loading="lazy"></div>
+      <div class="jc-body">
+        <h2 class="jc-title">The Ocean Office</h2>
+        <p class="jc-excerpt">A conversation with North Shore longboarder Rosie Jaffurs — on the place that raised her, the waves she'd rather share than keep, and what a life lived outdoors teaches you about the sun.</p>
+        <span class="jc-more">Read the story →</span>
+      </div>
+    </a>
     <a class="journal-card r" href="/journal/born-by-the-sea">
       <div class="jc-media"><img src="images/journal/tower-hero.jpg" alt="ANYARVO Journal — the AA lifeguard tower" loading="lazy"></div>
       <div class="jc-body">
